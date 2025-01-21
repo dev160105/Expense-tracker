@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Expense Tracker</h1>
+        <p>Track your income and expenses easily.</p>
+    </header>
+    <main>
+        <section class="balance">
+            <h2>Your Balance</h2>
+            <h3 id="balance">$0.00</h3>
+        </section>
+        <section class="income-expense">
+            <div>
+                <h3>Income</h3>
+                <p id="income" class="money positive">$0.00</p>
+            </div>
+            <div>
+                <h3>Expenses</h3>
+                <p id="expense" class="money negative">$0.00</p>
+            </div>
+        </section>
+        <section class="transaction-history">
+            <h2>Transaction History</h2>
+            <ul id="transactions"></ul>
+        </section>
+        <section class="add-transaction">
+            <h2>Add New Transaction</h2>
+            <form id="transaction-form">
+                <label for="text">Text</label>
+                <input type="text" id="text" placeholder="Enter text..." required>
+                <label for="amount">Amount (negative for expenses)</label>
+                <input type="number" id="amount" placeholder="Enter amount..." required>
+                <button type="submit">Add Transaction</button>
+            </form>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
